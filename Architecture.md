@@ -7,7 +7,7 @@ Visual representation of the system architecture, showing the interaction betwee
 # Frontend Architecture. 
 The frontend is built using FlutterFlow, which compiles to Flutter (Dart). It’s a low-code/no-code visual development environment that supports full UI logic integration and Firebase connectivity.
 
-Key components include:
+**Key components include:**
 - Authentication pages (Sign Up / Login for both students and landlords)
 - Home dashboard with tab navigation: Listings, Roommates, Messages, Profile
 - Dynamic UI Pages: Listing details, Roommate matches, Chat interface
@@ -18,28 +18,21 @@ Key components include:
 # Backend Architecture.  
 RentEase uses Firebase as a serverless backend to streamline development and scale effortlessly.
 
-Core backend services:
+## Core backend services:
 
-Firebase Authentication
+**Firebase Authentication**
+- Handles user registration and login (separate flows for students and landlords).
 
-Handles user registration and login (separate flows for students and landlords).
+**Cloud Firestore**
+- Stores user profiles, onboarding preferences, listings, roommate match data, and chat history.
+- Uses structured collections like users, listings, messages, and suggested_roommates.
 
-Cloud Firestore
+**Firebase Cloud Functions**
+- Custom backend logic, e.g., roommate matching based on onboarding data using scoring logic.
+- Also used to handle post-processing of data, future notifications, or scalable business logic.
 
-Stores user profiles, onboarding preferences, listings, roommate match data, and chat history.
+**Firebase Storage**
+- Stores user-uploaded images such as profile pictures and listing photos.
 
-Uses structured collections like users, listings, messages, and suggested_roommates.
-
-Firebase Cloud Functions
-
-Custom backend logic, e.g., roommate matching based on onboarding data using scoring logic.
-
-Also used to handle post-processing of data, future notifications, or scalable business logic.
-
-Firebase Storage
-
-Stores user-uploaded images such as profile pictures and listing photos.
-
-Firebase Analytics & Crashlytics:
-
- -Tracks key metrics like DAU/MAU, 7-day retention, crash logs, and feature usage.
+**Firebase Analytics & Crashlytics:**
+- Tracks key metrics like DAU/MAU, 7-day retention, crash logs, and feature usage.

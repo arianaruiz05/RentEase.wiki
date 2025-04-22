@@ -1,4 +1,4 @@
-**# Project name: **RentEase
+**# Project Name: **RentEase
 
 **# Purpose:** RentEase aims to streamline the off-campus housing experience for college students by offering a secure, efficient platform for finding rentals and roommates. 
 The project's primary goals are to:

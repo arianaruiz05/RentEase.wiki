@@ -1,10 +1,10 @@
-# Purpose: 
+# Purpose 
 This section outlines the structural blueprint of the RentEase application, detailing how the frontend and backend components interact to deliver core functionalities like housing listings, secure messaging, and AI-driven roommate matching. The goal is to help developers understand the system layout and dependencies for easier onboarding, debugging, and future development.
 
-# Architecture Diagram. 
+# Architecture Diagram 
 Visual representation of the system architecture, showing the interaction between different components.
 
-# Frontend Architecture. 
+# Frontend Architecture 
 The frontend is built using FlutterFlow, which compiles to Flutter (Dart). It’s a low-code/no-code visual development environment that supports full UI logic integration and Firebase connectivity.
 
 **Key components include:**
@@ -15,7 +15,7 @@ The frontend is built using FlutterFlow, which compiles to Flutter (Dart). It’
 - In-app state management using FlutterFlow's built-in state system
 - Firebase Analytics integration for retention, engagement, and behavior tracking
 
-# Backend Architecture.  
+# Backend Architecture 
 RentEase uses Firebase as a serverless backend to streamline development and scale effortlessly.
 
 ## Core backend services:

@@ -11,7 +11,7 @@ Guide users through the complexities of rental agreements, especially first-time
 RentEase is a mobile/web platform developed by students for students that provides AI-powered housing and roommate matching, verified property listings, and secure communication tools. Tailored to the URI community with potential scalability, it addresses the common challenges students face in the rental market.
 
 **Main features:**
-*Verified Listings: Ensures properties are legitimate through verification processes, reducing scams.
+* Verified Listings: Ensures properties are legitimate through verification processes, reducing scams.
 * Secure Messaging: Allows users to communicate with landlords and potential roommates safely within the app.
 * Review & Rating System: Lets users rate landlords and properties to build community trust.
 * Housing Concierge (Premium): Paid feature offering personalized housing help.

@@ -41,4 +41,5 @@ Firebase Storage
 Stores user-uploaded images such as profile pictures and listing photos.
 
 Firebase Analytics & Crashlytics:
+
  -Tracks key metrics like DAU/MAU, 7-day retention, crash logs, and feature usage.

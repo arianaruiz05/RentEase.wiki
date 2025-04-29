@@ -2,11 +2,11 @@
 The Firestore database is designed to support the RentEase platform, enabling core features such as user profiles, roommate preferences, housing listings, in-app messaging, and user behavior tracking. It stores structured, real-time data for tenant-landlord matching, secure messaging, and personalized search experiences.
 # Database Diagram. 
 users
-├── roommatePref
-├── search_to_contact
+ ├── roommatePref
+ ├── search_to_contact
 
 properties
-├── properties_amenaties
+ ├── properties_amenaties
 
 surveyResponses
 

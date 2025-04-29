@@ -23,3 +23,5 @@
 # Wireframes: 
 ![](https://github.com/arianaruiz05/RentEase/blob/main/docs/Figma.png)
 # App Screen Flow: 
+![](https://github.com/arianaruiz05/RentEase/blob/main/docs/FFFlow1.png)
+![](https://github.com/arianaruiz05/RentEase/blob/main/docs/FFFlow2.png)

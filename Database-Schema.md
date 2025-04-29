@@ -137,5 +137,3 @@ chats_message:
 | uid            | String                |
 | created_time   | DateTime              |
 | phone_number   | String                |
-# JSON Schema. 
-305Soft standard JSON schema

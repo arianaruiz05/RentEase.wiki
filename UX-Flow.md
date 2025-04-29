@@ -21,5 +21,5 @@
    * The bottom tab bar offers quick access to: Home, Listings, Messages, and Profile.
 
 # Wireframes: 
-Visual sketches of each app screen.
+![](https://github.com/arianaruiz05/RentEase/blob/main/docs/Figma.png)
 # App Screen Flow: 

@@ -4,7 +4,8 @@ The purpose of this document is to detail the configuration and usage of key bac
 We implemented Google Sign-In and regular email/password authentication using Firebase Authentication. Users can register and log in either with their Google account or by creating an account with their email and password. No additional custom rules or third-party integrations beyond Firebase’s default behavior were used for authentication. Authentication status is checked to manage access to user-specific data across the app.
 # Database Security. 
 We used Firebase Firestore as the database, with security rules applied to control access:
-rules_version = '2';
+
+'rules_version = '2';
 service firebase.storage {
   match /b/{bucket}/o {
     match /{allPaths=**} {
@@ -15,7 +16,7 @@ service firebase.storage {
       allow write: if request.auth.uid == userId;
     }
   }
-}
+}'
 These rules restrict general access to deny all read and write requests by default, except for specific user files under /users/{userId}/, where reads are allowed publicly, but writes are only allowed if the user is authenticated and writing to their own user folder.
 
 However, due to issues integrating FlutterFlow with Firebase Storage during development, we temporarily opened up full read and write access to storage to allow proper functionality. This was a necessary workaround while troubleshooting connection problems and will need to be secured properly before production.

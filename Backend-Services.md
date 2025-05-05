@@ -5,18 +5,19 @@ We implemented Google Sign-In and regular email/password authentication using Fi
 # Database Security. 
 We used Firebase Firestore as the database, with security rules applied to control access:
 
-'rules_version = '2';
-service firebase.storage {
-  match /b/{bucket}/o {
-    match /{allPaths=**} {
-      allow read, write: if false;
-    }
-    match /users/{userId}/{allPaths=**} {
-      allow read: if true;
-      allow write: if request.auth.uid == userId;
-    }
-  }
-}'
+`rules_version = '2';`
+`service firebase.storage {`
+  `match /b/{bucket}/o {`
+    `match /{allPaths=**} {`
+      `allow read, write: if false;`
+    `}`
+    `match /users/{userId}/{allPaths=**} {`
+      `allow read: if true;`
+      `allow write: if request.auth.uid == userId;`
+    `}`
+  `}`
+`}`
+
 These rules restrict general access to deny all read and write requests by default, except for specific user files under /users/{userId}/, where reads are allowed publicly, but writes are only allowed if the user is authenticated and writing to their own user folder.
 
 However, due to issues integrating FlutterFlow with Firebase Storage during development, we temporarily opened up full read and write access to storage to allow proper functionality. This was a necessary workaround while troubleshooting connection problems and will need to be secured properly before production.

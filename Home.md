@@ -1,5 +1,13 @@
 Welcome to the RentEase Wiki!
 
+Table of contents
+
+[Architecture](https://github.com/arianaruiz05/RentEase/wiki/Architecture)
+[Backend Services](https://github.com/arianaruiz05/RentEase/wiki/Backend-Services)
+[Database Schema](https://github.com/arianaruiz05/RentEase/wiki/Database-Schema)
+[Metrics](https://github.com/arianaruiz05/RentEase/wiki/Metrics)
+[UX Flow](https://github.com/arianaruiz05/RentEase/wiki/UX-Flow)
+
 # Project Name: 
 RentEase
 

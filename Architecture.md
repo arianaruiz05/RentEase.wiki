@@ -2,6 +2,8 @@
 This section outlines the structural blueprint of the RentEase application, detailing how the frontend and backend components interact to deliver core functionalities like housing listings, secure messaging, and AI-driven roommate matching. The goal is to help developers understand the system layout and dependencies for easier onboarding, debugging, and future development.
 
 # Architecture Diagram 
+![SA](https://github.com/arianaruiz05/RentEase/blob/f2e1e19fbd8187b509fab520f852fa03a0f21da4/docs/Screenshot%202025-05-12%20020947.png)
+
 Visual representation of the system architecture, showing the interaction between different components.
 
 # Frontend Architecture 
